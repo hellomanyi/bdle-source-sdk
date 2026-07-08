@@ -1,0 +1,104 @@
+SECURITY.md
+  s_1673388a142c05::t_6828c38f7fed24 1-13 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4de8b1f2acf078fdd471b1","tool_type":"agent","tool_id":"Write","line_ranges":[{"Range":[1,13]}]}]}
+README.md
+  s_1673388a142c05::t_cffa2459100945 46-50 gitai:{"mixed_line_ranges":[],"operations":[{"operation_id":"6a4de8c4f2acf078fdd471b4","tool_type":"agent","tool_id":"Edit","line_ranges":[{"Range":[46,50]}]}]}
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "7e54740934cbe63ad3d787c7f42eb1916e041a18",
+  "prompts": {},
+  "sessions": {
+    "s_1673388a142c05": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a4de821f2acf078fdd4718d",
+        "model": "openrouter-3o__dev"
+      },
+      "human_author": "manyibo <manyibo@bytedance.com>"
+    }
+  },
+  "attestation_metadata": {
+    "README.md": [
+      {
+        "hash": "s_1673388a142c05::t_cffa2459100945",
+        "line_ranges": [
+          {
+            "Range": [
+              46,
+              50
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4de8c4f2acf078fdd471b4",
+            "tool_type": "agent",
+            "tool_id": "Edit",
+            "line_ranges": [
+              {
+                "Range": [
+                  46,
+                  50
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "SECURITY.md": [
+      {
+        "hash": "s_1673388a142c05::t_6828c38f7fed24",
+        "line_ranges": [
+          {
+            "Range": [
+              1,
+              13
+            ]
+          }
+        ],
+        "mixed_line_ranges": [],
+        "operations": [
+          {
+            "operation_id": "6a4de8b1f2acf078fdd471b1",
+            "tool_type": "agent",
+            "tool_id": "Write",
+            "line_ranges": [
+              {
+                "Range": [
+                  1,
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "remote_transcripts": {
+    "s_1673388a142c05": {
+      "tool": "trae",
+      "conversation_id": "6a4de821f2acf078fdd4718d",
+      "session_id": "6a4de821f2acf078fdd4718d",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_1673388a142c05::t_6828c38f7fed24": {
+      "tool": "trae",
+      "conversation_id": "6a4de821f2acf078fdd4718d",
+      "session_id": "6a4de821f2acf078fdd4718d",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    },
+    "s_1673388a142c05::t_cffa2459100945": {
+      "tool": "trae",
+      "conversation_id": "6a4de821f2acf078fdd4718d",
+      "session_id": "6a4de821f2acf078fdd4718d",
+      "status": "remote_only",
+      "message": "Remote transcript resolution is not implemented yet for TRAE prompts."
+    }
+  }
+}
